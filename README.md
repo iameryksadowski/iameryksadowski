@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Eryk Sadowski
 
-I'm an **IT & Creative Director** at **[Profitway](https://profitway.pl)**, a Digital 360 Agency based in Warsaw, Poland. With **18+ years of experience**, I bridge the gap between technology and business — from strategy and design to development, deployment, and digital campaigns. I build things that work and look good doing it.
+I'm a **Product Architect** at **[Profitway](https://profitway.pl)**, a Digital 360 Agency based in Warsaw, Poland. With **18+ years of experience**, I bridge the gap between technology and business — from strategy and design to development, deployment, and digital campaigns. I build things that work and look good doing it.
 
 ## 🛠 What I Do:
 - **Web Development**: Building high-performance websites and web applications with Next.js, React, TypeScript, and Tailwind CSS.
